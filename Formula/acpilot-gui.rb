@@ -1,23 +1,25 @@
 class AcpilotGui < Formula
   desc "The native desktop app"
   homepage "https://github.com/skamansam/acpilot"
-  version "0.2.8"
+  version "0.2.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.8/acpilot-gui-aarch64-apple-darwin.tar.gz"
-      sha256 "c74f9bafdba7d8738b36e514e6168c8d71553ed48f315a39f9b4eca99238bb3b"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.9/acpilot-gui-aarch64-apple-darwin.tar.gz"
+      sha256 "508c3bd0a3e9f7bcb85bdc36ec7fd2cb2a656b05c281d8540c6e78b45f94c941"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.8/acpilot-gui-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.9/acpilot-gui-x86_64-apple-darwin.tar.gz"
+      sha256 "b59d084f125bf7b3012283867cd61078e58f5d413c8a8d299e30c5b5b6d55123"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.8/acpilot-gui-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.9/acpilot-gui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9b99cf8989fc37fd5c025c42f24adeef6d506b9a6f65340d5eed8307bb13fce7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.8/acpilot-gui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0c33f1d17b0b2f2fb1bdc8b99001873f37af56a096f07e21d104567b805bc99f"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.9/acpilot-gui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "501c6ea45e884467436cb02e3b2533b54c27955a3832fd9eb474e8143ade2ee2"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
@@ -25,13 +27,9 @@ class AcpilotGui < Formula
   BINARY_ALIASES = {
     "aarch64-apple-darwin": {},
     "aarch64-unknown-linux-gnu": {},
-    "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static": {},
     "x86_64-apple-darwin": {},
     "x86_64-pc-windows-gnu": {},
-    "x86_64-unknown-linux-gnu": {},
-    "x86_64-unknown-linux-musl-dynamic": {},
-    "x86_64-unknown-linux-musl-static": {}
+    "x86_64-unknown-linux-gnu": {}
   }
 
   def target_triple
