@@ -1,25 +1,25 @@
 class AcpilotGui < Formula
   desc "The native desktop app"
   homepage "https://github.com/skamansam/acpilot"
-  version "0.2.13"
+  version "0.2.14"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.13/acpilot-gui-aarch64-apple-darwin.tar.gz"
-      sha256 "2f3eb666dee0b3f2fe2d74c457475b19f52312ad22f541151b331430d200b4fa"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.14/acpilot-gui-aarch64-apple-darwin.tar.gz"
+      sha256 "9a244272600464e70e49b12f9c905ebe9ba26edbb400d6a9f8ac9f1913fe49db"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.13/acpilot-gui-x86_64-apple-darwin.tar.gz"
-      sha256 "5df2713791d49059d0dd70f2b8142923dc8028848f0b97fd27d192c2da65640d"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.14/acpilot-gui-x86_64-apple-darwin.tar.gz"
+      sha256 "abd59fd277d2fe73fce327a58b8346ad257eebce0bcdc066b72b1f1be396e275"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.13/acpilot-gui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3fce6b4a635cd2f456324b87678f88e8f0e172d24d0e805472c1f01dfb686268"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.14/acpilot-gui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1452e372f99fa6e769059bb1325b58c36deb24fcf0e214865573a42db3b2cbee"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.13/acpilot-gui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "044fc258e6ec527c26466adb6a3ad125012fd2f40521ed6bc440c228b798fa4d"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.14/acpilot-gui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "43294feaf2e9253d398ef53caef0dd89646d3c89c0ed8b87c1500b4b009a12cd"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
