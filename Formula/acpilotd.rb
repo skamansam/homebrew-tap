@@ -1,25 +1,25 @@
 class Acpilotd < Formula
   desc "The Acpilot daemon: owns sessions, agents, permissions and terminals"
   homepage "https://github.com/skamansam/acpilot"
-  version "0.2.16"
+  version "0.2.17"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.16/acpilotd-aarch64-apple-darwin.tar.gz"
-      sha256 "5f7a5346db0985189db727a5fc8f08126811e07befd2037cfb4ca688081e8bbd"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.17/acpilotd-aarch64-apple-darwin.tar.gz"
+      sha256 "0e0cc3db4d75f5a5fca387659bd12b9c2ab254da555dcbb15b08a572a47f5de0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.16/acpilotd-x86_64-apple-darwin.tar.gz"
-      sha256 "cf879c78e4bb49fa28adb15b4994fbe56fab2d08360e35680c3fb0a0449547ef"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.17/acpilotd-x86_64-apple-darwin.tar.gz"
+      sha256 "1ba4c944d719852cbfd92f40fe6b37888b6cf850a26cabba2e6456cbff5aef2d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.16/acpilotd-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10641cf4be0c72fb428cf22fbeee52729c59b59a421ad6397c2a8d956b55aa68"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.17/acpilotd-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6cf32293fd8de4160d469f57d34e977dc6d16645cf31dc1b2a6cc23520252066"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.16/acpilotd-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18a8b8660940d7e0da03d42d833464bd5eae6604bb7610ea0e0d8cbdd824d264"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.17/acpilotd-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9da83034f269976938b5f8b5aebb896ef8caef650bf012c46e6d8024a59c5a15"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
