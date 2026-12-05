@@ -5,21 +5,21 @@ class Acpilotd < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/skamansam/acpilot/releases/download/v0.2.18/acpilotd-aarch64-apple-darwin.tar.gz"
-      sha256 "f9c5c067475ff8fbb43aee506e93f31c18ec513af5b5d8b4b1edd1e727fe5b45"
+      sha256 "5761716e08e2751c0339d63e14c51c373f3c70c9d67bef4dde7d2a4ea977efa0"
     end
     if Hardware::CPU.intel?
       url "https://github.com/skamansam/acpilot/releases/download/v0.2.18/acpilotd-x86_64-apple-darwin.tar.gz"
-      sha256 "2f43083ed2d907ec3a24c52ad6e12e287b9f876f89611ea7f2722c3b2f88a5ed"
+      sha256 "3879032b769d8a8d67cbf81d60b5c6df7775231a4c54e04018fb22e67c777c1e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/skamansam/acpilot/releases/download/v0.2.18/acpilotd-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e78cf720cf53ab6a092e155c7a25a37f8b14bdd3981406a75e3ad2b9425ae470"
+      sha256 "ee692182e837125fadc8a89b61943f9500d058d406dedc2cf11015a633e804da"
     end
     if Hardware::CPU.intel?
       url "https://github.com/skamansam/acpilot/releases/download/v0.2.18/acpilotd-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3802df40c97119593b88aa1d8fc4637ba36d29c08d82ef4c72557eb267b85794"
+      sha256 "22dbaeac208c124e4a19da7433806cbc041ba7bec7a2d4c062c026f576933a6f"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
