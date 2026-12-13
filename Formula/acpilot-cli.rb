@@ -1,25 +1,25 @@
 class AcpilotCli < Formula
   desc "The acpilot command line: a typed client for the daemon API"
   homepage "https://github.com/skamansam/acpilot"
-  version "0.2.29"
+  version "0.2.30"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.29/acpilot-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "37f84b2a89b0bbcf41c48661096115f77f3de6700908ee3ad21a35da7955a733"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.30/acpilot-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "4a5d79d675d7dc9e6790b8150fbff613df86c81c5c9ad30f2d434ef5ddea36f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.29/acpilot-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "270d74c8da2f8c1536b6bc0c6bd620efb5d9c5c2434a7c28183e8e230477cc30"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.30/acpilot-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "0781b9cd040921e78441c6279f6f9758d87085c79299a63615304f0b7735ced5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.29/acpilot-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9143ee934a158c5877a76fa96ba282ca9acb8c1be087a10caedf904191c948d1"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.30/acpilot-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a74b7853da9bf7c27b01570dbcbab278c1dcf350c122dbd171e5e2ac036f74f5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/skamansam/acpilot/releases/download/v0.2.29/acpilot-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5b8ed6f8053f689988e361f5cc5448990241f547caa79ba83f91a0c602c491f1"
+      url "https://github.com/skamansam/acpilot/releases/download/v0.2.30/acpilot-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f3e17b73ce28f9a48e14a88961189b73b854a4cf3c5983b6fab0556e3d62335a"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
